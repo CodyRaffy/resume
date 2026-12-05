@@ -34,5 +34,5 @@
   
   <!-- Text -->
   <text x="90" y="155" font-family="Arial, sans-serif" font-size="28" fill="white" text-anchor="middle" font-weight="bold">AI</text>
-  <text x="90" y="172" font-family="Arial, sans-serif" font-size="14" fill="white" text-anchor="middle" opacity="0.9">Machine Learning</text>
+  <text x="90" y="172" font-family="Arial, sans-serif" font-size="14" fill="white" text-anchor="middle" opacity="0.9">Assisted Engineering</text>
 </svg>
