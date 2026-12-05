@@ -24,6 +24,7 @@
     <meta property="og:url" content="https://codyraffensperger.com/skills.html">
     <meta property="og:title" content="Skills - Cody Raffensperger">
     <meta property="og:description" content="Technical skills: AI-assisted engineering with Claude Code, .NET, C#, Node.js, React, Next.js, Angular, TypeScript, SQL Server, Azure and more.">
+    <meta property="og:image" content="https://codyraffensperger.com/images/Cody_Image.jpg">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary">
@@ -35,14 +36,14 @@
     <link rel="stylesheet" href="./styles/main.css" />
 </head>
 
-<body>
+<body class="page-body">
     <!-- Google Tag Manager (noscript) -->
     <noscript>
         <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MMKF9FZ" height="0" width="0"
             style="display:none;visibility:hidden"></iframe>
     </noscript>
     <!-- End Google Tag Manager (noscript) -->
-    <nav id="nav-main" class="navbar navbar-expand-md navbar-dark bg-dark">
+    <nav id="nav-main" class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
         <div class="container-fluid">
             <a class="navbar-brand" href="./index.html">Cody Raffensperger</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
@@ -92,284 +93,230 @@
         </div>
     </nav>
 
-    <div class="container">
-        <br>
-        <h1>Skills</h1>
-        <p class="lead">
-            I am a .NET and Node.js web developer and architect who works across the common web frameworks and
-            technologies, runs them on Azure, and uses AI tools every day.
-        </p>
-        <ul>
-            <li><a href="#ai">AI-Assisted Engineering</a></li>
-            <li><a href="#azure">Microsoft Azure</a></li>
-            <li><a href="#server">Server Side Technologies</a></li>
-            <li><a href="#client">Client Side Technologies</a></li>
-            <li><a href="#misc">DevOps, Tools and Miscellaneous</a></li>
-        </ul>
-
-        <hr class="my-4">
-
-        <h2 id="ai">AI-Assisted Engineering</h2>
-        <div class="row g-3 mb-4">
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Tools</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Claude Code</li>
-                            <li>Claude API and Agent SDK</li>
-                            <li>GitHub Copilot, including Copilot in the terminal</li>
-                            <li>Microsoft 365 Copilot</li>
-                            <li>Model Context Protocol (MCP) servers</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Practices</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Prompt engineering and context engineering</li>
-                            <li>AI agents in CI/CD: automated code review and scheduled tasks</li>
-                            <li>AI automation for the work where it fits</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">What I use it for</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Hardening applications against security weaknesses</li>
-                            <li>Modernizing enterprise systems</li>
-                            <li>Building new applications faster</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+    <header class="page-hero">
+        <div class="container">
+            <h1>Skills</h1>
+            <p class="lead">I am a .NET and Node.js web developer and architect who works across the common web frameworks and technologies, runs them on Azure, and uses AI tools every day.</p>
+            <nav class="page-jump" aria-label="Skill sections">
+                <a href="#ai">AI-Assisted Engineering</a>
+                <a href="#azure">Microsoft Azure</a>
+                <a href="#server">Server Side Technologies</a>
+                <a href="#client">Client Side Technologies</a>
+                <a href="#misc">DevOps, Tools and Miscellaneous</a>
+            </nav>
         </div>
+    </header>
 
-        <h2 id="azure">Microsoft Azure</h2>
-        <p>Experienced across the Azure ecosystem at the infrastructure and operations level. Certified Azure Administrator Associate and Azure Developer Associate.</p>
-        <div class="row g-3 mb-4">
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Compute and containers</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>App Service</li>
-                            <li>Azure Functions</li>
-                            <li>Azure Kubernetes Service</li>
-                            <li>Azure Container Apps and Container Registry</li>
-                        </ul>
-                    </div>
+    <main class="container page-main">
+        <section id="ai" class="accent-section accent-purple" aria-labelledby="ai-title">
+            <h2 id="ai-title">AI-Assisted Engineering</h2>
+            <div class="card-grid">
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Tools</h3>
+                    <ul class="chips">
+                        <li>Claude Code</li>
+                        <li>Claude API and Agent SDK</li>
+                        <li>GitHub Copilot, including Copilot in the terminal</li>
+                        <li>Microsoft 365 Copilot</li>
+                        <li>Model Context Protocol (MCP) servers</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Practices</h3>
+                    <ul class="accent-list">
+                        <li>Prompt engineering and context engineering</li>
+                        <li>AI agents in CI/CD: automated code review and scheduled tasks</li>
+                        <li>AI automation for the work where it fits</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">What I use it for</h3>
+                    <ul class="accent-list">
+                        <li>Hardening applications against security weaknesses</li>
+                        <li>Modernizing enterprise systems</li>
+                        <li>Building new applications faster</li>
+                    </ul>
                 </div>
             </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Data and messaging</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Azure SQL Database</li>
-                            <li>Azure Cosmos DB</li>
-                            <li>Azure Storage (Blob, Queue, Table)</li>
-                            <li>Azure Service Bus and Event Grid</li>
-                        </ul>
-                    </div>
+        </section>
+
+        <section id="azure" class="accent-section accent-blue" aria-labelledby="azure-title">
+            <h2 id="azure-title">Microsoft Azure</h2>
+            <p class="section-intro">Experienced across the Azure ecosystem at the infrastructure and operations level. Certified Azure Administrator Associate and Azure Developer Associate.</p>
+            <div class="card-grid">
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Compute and containers</h3>
+                    <ul class="chips">
+                        <li>App Service</li>
+                        <li>Azure Functions</li>
+                        <li>Azure Kubernetes Service</li>
+                        <li>Azure Container Apps and Container Registry</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Data and messaging</h3>
+                    <ul class="chips">
+                        <li>Azure SQL Database</li>
+                        <li>Azure Cosmos DB</li>
+                        <li>Azure Storage (Blob, Queue, Table)</li>
+                        <li>Azure Service Bus and Event Grid</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Networking and API</h3>
+                    <ul class="chips">
+                        <li>Virtual networks, private endpoints and NSGs</li>
+                        <li>Application Gateway and Front Door</li>
+                        <li>Azure API Management</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Identity and security</h3>
+                    <ul class="accent-list">
+                        <li>Microsoft Entra ID: app registrations and managed identities</li>
+                        <li>Azure Key Vault</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Operations and delivery</h3>
+                    <ul class="accent-list">
+                        <li>Azure Monitor, Application Insights and Log Analytics</li>
+                        <li>Bicep and ARM templates</li>
+                        <li>Azure DevOps: Pipelines, Repos and Boards</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">AI</h3>
+                    <ul class="chips">
+                        <li>Azure OpenAI and Azure AI Foundry</li>
+                    </ul>
                 </div>
             </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Networking and API</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Virtual networks, private endpoints and NSGs</li>
-                            <li>Application Gateway and Front Door</li>
-                            <li>Azure API Management</li>
-                        </ul>
-                    </div>
+        </section>
+
+        <section id="server" class="accent-section accent-green" aria-labelledby="server-title">
+            <h2 id="server-title">Server Side Technologies</h2>
+            <div class="card-grid">
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">.NET</h3>
+                    <ul class="chips">
+                        <li>C#</li>
+                        <li>.NET 6 through .NET 10 and ASP.NET Core</li>
+                        <li>Minimal APIs</li>
+                        <li>Blazor</li>
+                        <li>SignalR</li>
+                        <li>ASP.NET, ASP.NET MVC and ASP.NET Web API</li>
+                        <li>Entity Framework, Dapper and NHibernate</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Node.js and APIs</h3>
+                    <ul class="chips">
+                        <li>Node.js</li>
+                        <li>Express</li>
+                        <li>Mongoose</li>
+                        <li>npm</li>
+                        <li>REST API design and OpenAPI/Swagger</li>
+                        <li>GraphQL</li>
+                        <li>OAuth 2.0 and OpenID Connect</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Databases</h3>
+                    <ul class="chips">
+                        <li>SQL Server</li>
+                        <li>Oracle</li>
+                        <li>MongoDB</li>
+                        <li>DB2</li>
+                        <li>Redis</li>
+                    </ul>
                 </div>
             </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Identity and security</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Microsoft Entra ID: app registrations and managed identities</li>
-                            <li>Azure Key Vault</li>
-                        </ul>
-                    </div>
+        </section>
+
+        <section id="client" class="accent-section accent-orange" aria-labelledby="client-title">
+            <h2 id="client-title">Client Side Technologies</h2>
+            <div class="card-grid">
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Languages</h3>
+                    <ul class="chips">
+                        <li>TypeScript</li>
+                        <li>JavaScript</li>
+                        <li>HTML 5</li>
+                        <li>CSS 3 and Sass</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Frameworks</h3>
+                    <ul class="chips">
+                        <li>React and Redux</li>
+                        <li>Next.js</li>
+                        <li>Angular and AngularJS</li>
+                        <li>Astro</li>
+                        <li>Bootstrap and Tailwind CSS</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Libraries and build tools</h3>
+                    <ul class="chips">
+                        <li>RxJS and Immutable.js</li>
+                        <li>KnockoutJS</li>
+                        <li>Vite, Webpack and Gulp</li>
+                    </ul>
                 </div>
             </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Operations and delivery</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Azure Monitor, Application Insights and Log Analytics</li>
-                            <li>Bicep and ARM templates</li>
-                            <li>Azure DevOps: Pipelines, Repos and Boards</li>
-                        </ul>
-                    </div>
+        </section>
+
+        <section id="misc" class="accent-section accent-grey" aria-labelledby="misc-title">
+            <h2 id="misc-title">DevOps, Tools and Miscellaneous</h2>
+            <div class="card-grid">
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">DevOps and security</h3>
+                    <ul class="chips">
+                        <li>Git and GitHub Actions</li>
+                        <li>Docker</li>
+                        <li>Cloudflare</li>
+                        <li>PowerShell</li>
+                        <li>Static analysis and dependency scanning (SAST, SCA)</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Tools and testing</h3>
+                    <ul class="chips">
+                        <li>Visual Studio and Visual Studio Code</li>
+                        <li>xUnit and NUnit</li>
+                        <li>Jest and Vitest</li>
+                        <li>Playwright</li>
+                    </ul>
+                </div>
+                <div class="panel panel-accent">
+                    <h3 class="panel-label">Other</h3>
+                    <ul class="chips">
+                        <li>Agile/Scrum team leadership</li>
+                        <li>Microsoft Teams app development (Teams Application Developer Associate)</li>
+                        <li>HoloLens and StereoKit</li>
+                        <li>Unity and Phaser</li>
+                        <li>C++, C and Java</li>
+                    </ul>
                 </div>
             </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">AI</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Azure OpenAI and Azure AI Foundry</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+        </section>
+
+    </main>
+
+
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <span>&copy; 2026 Cody Raffensperger &middot; Tallahassee, FL</span>
+            <span class="site-footer-links">
+                <a href="mailto:cody.raffensperger@gmail.com">Email</a>
+                <a href="https://www.linkedin.com/in/cody-raffensperger-7a951a7a" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="./documents/CodyRaffenspergerResume.pdf" target="_blank">Resume</a>
+            </span>
         </div>
-
-        <h2 id="server">Server Side Technologies</h2>
-        <div class="row g-3 mb-4">
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">.NET</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>C#</li>
-                            <li>.NET 6 through .NET 10 and ASP.NET Core</li>
-                            <li>Minimal APIs</li>
-                            <li>Blazor</li>
-                            <li>SignalR</li>
-                            <li>ASP.NET, ASP.NET MVC and ASP.NET Web API</li>
-                            <li>Entity Framework, Dapper and NHibernate</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Node.js and APIs</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Node.js</li>
-                            <li>Express</li>
-                            <li>Mongoose</li>
-                            <li>npm</li>
-                            <li>REST API design and OpenAPI/Swagger</li>
-                            <li>GraphQL</li>
-                            <li>OAuth 2.0 and OpenID Connect</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Databases</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>SQL Server</li>
-                            <li>Oracle</li>
-                            <li>MongoDB</li>
-                            <li>DB2</li>
-                            <li>Redis</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <h2 id="client">Client Side Technologies</h2>
-        <div class="row g-3 mb-4">
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Languages</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>TypeScript</li>
-                            <li>JavaScript</li>
-                            <li>HTML 5</li>
-                            <li>CSS 3 and Sass</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Frameworks</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>React and Redux</li>
-                            <li>Next.js</li>
-                            <li>Angular and AngularJS</li>
-                            <li>Astro</li>
-                            <li>Bootstrap and Tailwind CSS</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Libraries and build tools</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>RxJS and Immutable.js</li>
-                            <li>KnockoutJS</li>
-                            <li>Vite, Webpack and Gulp</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <h2 id="misc">DevOps, Tools and Miscellaneous</h2>
-        <div class="row g-3 mb-4">
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">DevOps and security</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Git and GitHub Actions</li>
-                            <li>Docker</li>
-                            <li>Cloudflare</li>
-                            <li>PowerShell</li>
-                            <li>Static analysis and dependency scanning (SAST, SCA)</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Tools and testing</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Visual Studio and Visual Studio Code</li>
-                            <li>xUnit and NUnit</li>
-                            <li>Jest and Vitest</li>
-                            <li>Playwright</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100">
-                    <h3 class="card-header h5">Other</h3>
-                    <div class="card-body">
-                        <ul class="mb-0">
-                            <li>Agile/Scrum team leadership</li>
-                            <li>Microsoft Teams app development (Teams Application Developer Associate)</li>
-                            <li>HoloLens and StereoKit</li>
-                            <li>Unity and Phaser</li>
-                            <li>C++, C and Java</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <br>
-    </div>
-
-
-
+    </footer>
 
     <!-- Bootstrap JS Bundle (includes Popper) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
