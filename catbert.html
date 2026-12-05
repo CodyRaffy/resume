@@ -14,9 +14,32 @@
   <!-- End Google Tag Manager -->
   <meta charset="utf-8">
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <title>Unity WebGL Player | Catbert</title>
+  <meta name="viewport" content="width=1000">
+  <title>Catbert - Unity WebGL Game by Cody Raffensperger</title>
+  <meta name="description" content="Catbert, a Unity WebGL game written in C# by Cody Raffensperger. Plays in a desktop browser.">
+  <link rel="canonical" href="https://codyraffensperger.com/catbert.html">
   <link rel="shortcut icon" href="TemplateData/favicon.ico">
   <link rel="stylesheet" href="TemplateData/style.css">
+  <style>
+    #back-link {
+      background: #171a33;
+      border-radius: 4px;
+      color: #fff;
+      font-family: Helvetica, Verdana, Arial, sans-serif;
+      font-size: 14px;
+      left: 12px;
+      padding: 6px 12px;
+      position: fixed;
+      text-decoration: none;
+      top: 12px;
+      z-index: 10;
+    }
+
+    #back-link:hover,
+    #back-link:focus-visible {
+      background: #40377a;
+    }
+  </style>
   <script src="TemplateData/UnityProgress.js"></script>
   <script src="Build/UnityLoader.js"></script>
   <script>
@@ -30,6 +53,7 @@
     <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MMKF9FZ" height="0" width="0" style="display:none;visibility:hidden"></iframe>
   </noscript>
   <!-- End Google Tag Manager (noscript) -->
+  <a id="back-link" href="./index.html#games">&larr; Back to codyraffensperger.com</a>
   <div class="webgl-content">
     <div id="gameContainer" style="width: 960px; height: 600px"></div>
     <div class="footer">
