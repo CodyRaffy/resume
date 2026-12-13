@@ -17,7 +17,7 @@
   "author": "Cody Raffensperger",
   "license": "ISC",
   "dependencies": {
-    "@capacitor/cli": "^8.0.2",
+    "@capacitor/cli": "^8.7.1",
     "@capacitor/core": "^8.0.2",
     "@capacitor/filesystem": "^8.1.0",
     "@capacitor/preferences": "^8.0.0",
